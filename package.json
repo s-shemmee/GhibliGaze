@@ -21,7 +21,7 @@
     "react-alice-carousel": "^2.9.1",
     "react-dom": "^18.2.0",
     "react-icons": "^5.2.1",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.7",
     "react-scroll": "^1.9.0",
     "react-slick": "^0.29.0",
     "slick-carousel": "^1.8.1"
@@ -39,5 +39,9 @@
     "prettier": "^2.8.0",
     "tailwindcss": "^3.3.5",
     "vite": "^6.4.6"
+  },
+  "overrides": {
+    "glob": "14.0.6",
+    "minimatch": "11.0.10"
   }
 }
